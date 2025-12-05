@@ -1,0 +1,32 @@
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Python compilation
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch and Models (Keep specific YOLO runs excluded)
+*.pth
+*.pt
+runs/
+yolo_best.pt
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data Folders
+taco_subset/
+weights_submission/
+submission/
