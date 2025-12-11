@@ -1,0 +1,802 @@
+[
+  {
+    "experiment_id": "EXP-001",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "dropout_rate = 0.1",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 546.59,
+      "accuracy": "6.37%",
+      "training_time_min": 0.34,
+      "improvement": -0.98
+    }
+  },
+  {
+    "experiment_id": "EXP-002",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "dropout_rate = 0.3",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 544.51,
+      "accuracy": "6.37%",
+      "training_time_min": 0.34,
+      "improvement": 1.1
+    }
+  },
+  {
+    "experiment_id": "EXP-003",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "dropout_rate = 0.5",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 556.63,
+      "accuracy": "6.37%",
+      "training_time_min": 0.34,
+      "improvement": -11.01
+    }
+  },
+  {
+    "experiment_id": "EXP-004",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "num_layers = 1",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 561.29,
+      "accuracy": "6.65%",
+      "training_time_min": 0.27,
+      "improvement": -15.68
+    }
+  },
+  {
+    "experiment_id": "EXP-005",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "num_layers = 3",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 541.57,
+      "accuracy": "6.37%",
+      "training_time_min": 0.35,
+      "improvement": 4.04
+    }
+  },
+  {
+    "experiment_id": "EXP-006",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "learning_rate = 0.0001",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 536.64,
+      "accuracy": "6.37%",
+      "training_time_min": 0.36,
+      "improvement": 8.97
+    }
+  },
+  {
+    "experiment_id": "EXP-007",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "learning_rate = 0.01",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 602.26,
+      "accuracy": "6.41%",
+      "training_time_min": 0.62,
+      "improvement": -56.65
+    }
+  },
+  {
+    "experiment_id": "EXP-008",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "batch_size = 64",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 551.03,
+      "accuracy": "6.37%",
+      "training_time_min": 0.45,
+      "improvement": -5.41
+    }
+  },
+  {
+    "experiment_id": "EXP-011",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "dropout_rate = 0.1",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 547.55,
+      "accuracy": "6.37%",
+      "training_time_min": 0.34,
+      "improvement": -1.94
+    }
+  },
+  {
+    "experiment_id": "EXP-012",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "dropout_rate = 0.3",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 543.77,
+      "accuracy": "6.37%",
+      "training_time_min": 0.34,
+      "improvement": 1.84
+    }
+  },
+  {
+    "experiment_id": "EXP-013",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "dropout_rate = 0.5",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 557.01,
+      "accuracy": "6.37%",
+      "training_time_min": 0.35,
+      "improvement": -11.4
+    }
+  },
+  {
+    "experiment_id": "EXP-014",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "num_layers = 1",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 542.34,
+      "accuracy": "6.69%",
+      "training_time_min": 0.26,
+      "improvement": 3.27
+    }
+  },
+  {
+    "experiment_id": "EXP-015",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "num_layers = 3",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 542.33,
+      "accuracy": "6.37%",
+      "training_time_min": 0.34,
+      "improvement": 3.28
+    }
+  },
+  {
+    "experiment_id": "EXP-016",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "learning_rate = 0.0001",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 540.27,
+      "accuracy": "6.37%",
+      "training_time_min": 0.36,
+      "improvement": 5.34
+    }
+  },
+  {
+    "experiment_id": "EXP-017",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "learning_rate = 0.01",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 637.25,
+      "accuracy": "6.29%",
+      "training_time_min": 0.35,
+      "improvement": -91.64
+    }
+  },
+  {
+    "experiment_id": "EXP-018",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "learning_rate = 0.1",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 601.33,
+      "accuracy": "6.37%",
+      "training_time_min": 0.35,
+      "improvement": -55.71
+    }
+  },
+  {
+    "experiment_id": "EXP-019",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "batch_size = 32",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 604.29,
+      "accuracy": "6.37%",
+      "training_time_min": 0.71,
+      "improvement": -58.67
+    }
+  },
+  {
+    "experiment_id": "EXP-020",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "batch_size = 64",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 555.16,
+      "accuracy": "6.37%",
+      "training_time_min": 0.44,
+      "improvement": -9.55
+    }
+  },
+  {
+    "experiment_id": "EXP-021",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "batch_size = 256",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 539.74,
+      "accuracy": "6.37%",
+      "training_time_min": 0.29,
+      "improvement": 5.88
+    }
+  },
+  {
+    "experiment_id": "EXP-022",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "epochs = 20",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 546.42,
+      "accuracy": "6.37%",
+      "training_time_min": 0.33,
+      "improvement": -0.81
+    }
+  },
+  {
+    "experiment_id": "EXP-023",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "epochs = 40",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 544.69,
+      "accuracy": "6.37%",
+      "training_time_min": 0.34,
+      "improvement": 0.92
+    }
+  },
+  {
+    "experiment_id": "EXP-024",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "sequence_length = 10",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 542.34,
+      "accuracy": "6.37%",
+      "training_time_min": 0.33,
+      "improvement": 3.27
+    }
+  },
+  {
+    "experiment_id": "EXP-025",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "sequence_length = 15",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 543.17,
+      "accuracy": "6.37%",
+      "training_time_min": 0.33,
+      "improvement": 2.45
+    }
+  },
+  {
+    "experiment_id": "EXP-026",
+    "configuration": {
+      "model": "RNN",
+      "optimizer": "Adam",
+      "changed_parameter": "sequence_length = 30",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 545.61,
+      "experimental_perplexity": 539.97,
+      "accuracy": "6.37%",
+      "training_time_min": 0.33,
+      "improvement": 5.65
+    }
+  },
+  {
+    "experiment_id": "EXP-027",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "dropout_rate = 0.1",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 546.73,
+      "accuracy": "6.37%",
+      "training_time_min": 1.98,
+      "improvement": -5.75
+    }
+  },
+  {
+    "experiment_id": "EXP-028",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "dropout_rate = 0.3",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 540.6,
+      "accuracy": "6.37%",
+      "training_time_min": 2.02,
+      "improvement": 0.38
+    }
+  },
+  {
+    "experiment_id": "EXP-029",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "dropout_rate = 0.5",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 547.68,
+      "accuracy": "6.69%",
+      "training_time_min": 3.27,
+      "improvement": -6.7
+    }
+  },
+  {
+    "experiment_id": "EXP-030",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "num_layers = 1",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 530.39,
+      "accuracy": "6.37%",
+      "training_time_min": 1.11,
+      "improvement": 10.59
+    }
+  },
+  {
+    "experiment_id": "EXP-031",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "num_layers = 3",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 538.55,
+      "accuracy": "6.37%",
+      "training_time_min": 1.92,
+      "improvement": 2.43
+    }
+  },
+  {
+    "experiment_id": "EXP-032",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "learning_rate = 0.0001",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 536.55,
+      "accuracy": "6.37%",
+      "training_time_min": 1.95,
+      "improvement": 4.43
+    }
+  },
+  {
+    "experiment_id": "EXP-033",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "learning_rate = 0.01",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 531.09,
+      "accuracy": "6.37%",
+      "training_time_min": 1.93,
+      "improvement": 9.89
+    }
+  },
+  {
+    "experiment_id": "EXP-034",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "learning_rate = 0.1",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 576.24,
+      "accuracy": "6.37%",
+      "training_time_min": 1.99,
+      "improvement": -35.26
+    }
+  },
+  {
+    "experiment_id": "EXP-035",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "batch_size = 32",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 539.46,
+      "accuracy": "6.37%",
+      "training_time_min": 7.14,
+      "improvement": 1.51
+    }
+  },
+  {
+    "experiment_id": "EXP-036",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "batch_size = 64",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 539.66,
+      "accuracy": "6.37%",
+      "training_time_min": 3.68,
+      "improvement": 1.32
+    }
+  },
+  {
+    "experiment_id": "EXP-037",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "batch_size = 256",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 542.94,
+      "accuracy": "6.37%",
+      "training_time_min": 1.09,
+      "improvement": -1.97
+    }
+  },
+  {
+    "experiment_id": "EXP-038",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "epochs = 20",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 538.8,
+      "accuracy": "6.37%",
+      "training_time_min": 1.93,
+      "improvement": 2.18
+    }
+  },
+  {
+    "experiment_id": "EXP-039",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "epochs = 40",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 539.79,
+      "accuracy": "6.37%",
+      "training_time_min": 1.94,
+      "improvement": 1.18
+    }
+  },
+  {
+    "experiment_id": "EXP-040",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "sequence_length = 10",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 538.51,
+      "accuracy": "6.37%",
+      "training_time_min": 1.98,
+      "improvement": 2.47
+    }
+  },
+  {
+    "experiment_id": "EXP-041",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "sequence_length = 15",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 542.31,
+      "accuracy": "6.37%",
+      "training_time_min": 1.98,
+      "improvement": -1.34
+    }
+  },
+  {
+    "experiment_id": "EXP-042",
+    "configuration": {
+      "model": "LSTM",
+      "optimizer": "Adam",
+      "changed_parameter": "sequence_length = 30",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 540.98,
+      "experimental_perplexity": 537.44,
+      "accuracy": "6.37%",
+      "training_time_min": 1.94,
+      "improvement": 3.54
+    }
+  },
+  {
+    "experiment_id": "EXP-043",
+    "configuration": {
+      "model": "Transformer",
+      "optimizer": "Adam",
+      "changed_parameter": "num_attention_heads = 2",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 560.56,
+      "experimental_perplexity": 563.84,
+      "accuracy": "6.37%",
+      "training_time_min": 0.57,
+      "improvement": -3.29
+    }
+  },
+  {
+    "experiment_id": "EXP-044",
+    "configuration": {
+      "model": "Transformer",
+      "optimizer": "Adam",
+      "changed_parameter": "num_attention_heads = 8",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 560.56,
+      "experimental_perplexity": 567.98,
+      "accuracy": "6.37%",
+      "training_time_min": 0.57,
+      "improvement": -7.42
+    }
+  },
+  {
+    "experiment_id": "EXP-045",
+    "configuration": {
+      "model": "Transformer",
+      "optimizer": "Adam",
+      "changed_parameter": "feed_forward_dim = 256",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 560.56,
+      "experimental_perplexity": 567.08,
+      "accuracy": "6.37%",
+      "training_time_min": 0.55,
+      "improvement": -6.52
+    }
+  },
+  {
+    "experiment_id": "EXP-046",
+    "configuration": {
+      "model": "Transformer",
+      "optimizer": "Adam",
+      "changed_parameter": "feed_forward_dim = 1024",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 560.56,
+      "experimental_perplexity": 570.46,
+      "accuracy": "6.37%",
+      "training_time_min": 0.55,
+      "improvement": -9.9
+    }
+  },
+  {
+    "experiment_id": "EXP-047",
+    "configuration": {
+      "model": "Transformer",
+      "optimizer": "Adam",
+      "changed_parameter": "num_transformer_blocks = 1",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 560.56,
+      "experimental_perplexity": 564.34,
+      "accuracy": "6.37%",
+      "training_time_min": 0.56,
+      "improvement": -3.79
+    }
+  },
+  {
+    "experiment_id": "EXP-048",
+    "configuration": {
+      "model": "Transformer",
+      "optimizer": "Adam",
+      "changed_parameter": "num_transformer_blocks = 3",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 560.56,
+      "experimental_perplexity": 567.93,
+      "accuracy": "6.37%",
+      "training_time_min": 0.56,
+      "improvement": -7.37
+    }
+  },
+  {
+    "experiment_id": "EXP-049",
+    "configuration": {
+      "model": "Transformer",
+      "optimizer": "Adam",
+      "changed_parameter": "num_transformer_blocks = 4",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 560.56,
+      "experimental_perplexity": 562.5,
+      "accuracy": "6.37%",
+      "training_time_min": 0.55,
+      "improvement": -1.95
+    }
+  },
+  {
+    "experiment_id": "EXP-050",
+    "configuration": {
+      "model": "Transformer",
+      "optimizer": "Adam",
+      "changed_parameter": "sequence_length = 10",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 560.56,
+      "experimental_perplexity": 564.4,
+      "accuracy": "6.37%",
+      "training_time_min": 0.55,
+      "improvement": -3.84
+    }
+  },
+  {
+    "experiment_id": "EXP-051",
+    "configuration": {
+      "model": "Transformer",
+      "optimizer": "Adam",
+      "changed_parameter": "sequence_length = 15",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 560.56,
+      "experimental_perplexity": 564.52,
+      "accuracy": "6.37%",
+      "training_time_min": 0.55,
+      "improvement": -3.96
+    }
+  },
+  {
+    "experiment_id": "EXP-052",
+    "configuration": {
+      "model": "Transformer",
+      "optimizer": "Adam",
+      "changed_parameter": "sequence_length = 30",
+      "other_parameters": "baseline values (layers=2, dropout=0.2, lr=0.001, batch=128, seq len=20, heads=4, ff dim=512, transformer blocks=2)"
+    },
+    "results": {
+      "baseline_perplexity": 560.56,
+      "experimental_perplexity": 562.29,
+      "accuracy": "6.37%",
+      "training_time_min": 0.54,
+      "improvement": -1.73
+    }
+  }
+]
